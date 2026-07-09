@@ -12,7 +12,7 @@
   "plugins": [
     {
       "name": "marketing-skills",
-      "description": "23 marketing skills for technical marketers and founders: CRO, copywriting, SEO, paid ads, pricing strategy, referral programs, and more",
+      "description": "24 marketing skills for technical marketers and founders: CRO, copywriting, SEO, paid ads, pricing strategy, referral programs, and more",
       "source": "./",
       "strict": false,
       "skills": [
@@ -24,6 +24,7 @@
         "./skills/email-sequence",
         "./skills/form-cro",
         "./skills/free-tool-strategy",
+        "./skills/google-antigravity",
         "./skills/launch-strategy",
         "./skills/marketing-ideas",
         "./skills/marketing-psychology",

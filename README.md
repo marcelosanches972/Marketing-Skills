@@ -24,6 +24,7 @@ Skills are markdown files that give AI agents specialized knowledge and workflow
 | [email-sequence](skills/email-sequence/) | Build email sequences and drip campaigns | "email sequence," "drip campaign," "nurture" |
 | [form-cro](skills/form-cro/) | Optimize lead capture and contact forms | "form optimization," "lead form," "contact form" |
 | [free-tool-strategy](skills/free-tool-strategy/) | Plan engineering-as-marketing tools | "free tool," "calculator," "lead gen tool" |
+| [google-antigravity](skills/google-antigravity/) | Maximize organic visibility across all Google surfaces | "Google presence," "GBP," "Google Discover," "Google Shopping," "featured snippet," "Knowledge Panel," "dominate Google" |
 | [launch-strategy](skills/launch-strategy/) | Product launches and feature announcements | "launch," "Product Hunt," "feature release" |
 | [marketing-ideas](skills/marketing-ideas/) | 140 SaaS marketing ideas and strategies | "marketing ideas," "growth ideas," "how to market" |
 | [marketing-psychology](skills/marketing-psychology/) | 70+ mental models for marketing | "psychology," "mental models," "cognitive bias" |
@@ -47,7 +48,7 @@ Skills are markdown files that give AI agents specialized knowledge and workflow
 Use [add-skill](https://github.com/vercel-labs/add-skill) to install skills directly:
 
 ```bash
-# Install all skills
+# Install all skills (24 skills)
 npx add-skill coreyhaines31/marketingskills
 
 # Install specific skills
@@ -143,6 +144,7 @@ You can also invoke skills directly:
 - `programmatic-seo` - Scaled page generation
 - `competitor-alternatives` - Comparison and alternative pages
 - `schema-markup` - Structured data
+- `google-antigravity` - Full Google ecosystem visibility (Search, Maps, Discover, Shopping, Images, News)
 
 ### Paid & Distribution
 - `paid-ads` - Google, Meta, LinkedIn ad campaigns
